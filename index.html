@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>To-Do List</h1>
+        </header>
+
+        <section class="form-container">
+            <input type="text" id="taskInput" placeholder="New Task...">
+            <div class="datetime-inputs">
+                <input type="date" id="dateInput">
+                <input type="time" id="timeInput">
+            </div>
+            <textarea id="descriptionInput" placeholder="Add a detailed description..."></textarea>
+            <button id="addTaskBtn" class="btn add-btn">Add Task</button>
+        </section>
+
+        <section class="controls-container">
+            <div class="filter-options">
+                <button id="filterAllBtn" class="btn active-filter">All</button>
+                <button id="filterActiveBtn" class="btn">Active</button>
+                <button id="filterCompletedBtn" class="btn">Completed</button>
+            </div>
+            <button id="deleteAllBtn" class="btn delete-all-btn">Delete All</button>
+        </section>
+
+        <p id="emptyMessage" class="hidden">No tasks found. Start adding some!</p>
+
+        <ul id="taskList">
+            </ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
